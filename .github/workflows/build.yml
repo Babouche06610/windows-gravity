@@ -9,6 +9,9 @@ jobs:
       - uses: actions/checkout@v4
       - run: cargo test --release
       - run: cargo build --release
+      - name: Check that it starts without Visual C++ installed
+        shell: bash
+        run: if grep -qi vcruntime140 target/release/gravity.exe; then echo "needs Visual C++"; exit 1; fi
       - uses: actions/upload-artifact@v4
         with:
           name: gravity
