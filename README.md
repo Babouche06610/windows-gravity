@@ -6,7 +6,7 @@
 
 <img src="assets/demo.gif" alt="Windows fall, bounce into corners, run from the mouse, follow it in a line and orbit it, then go back where they were" width="800" />
 
-[**⬇ Download gravity.exe**](https://github.com/Babouche06610/windows-gravity/releases/latest/download/gravity.exe) · Windows 10 and 11 · about 300 KB, nothing to install
+[**⬇ Download gravity.exe**](https://github.com/Babouche06610/windows-gravity/releases/latest/download/gravity.exe) · Windows 10 and 11 · about 293 KB, nothing to install
 
 [Discord](https://discord.gg/krqDb83zG6) · [Support the studio](https://buymeacoffee.com/box2studio)
 
