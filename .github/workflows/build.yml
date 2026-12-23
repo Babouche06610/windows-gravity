@@ -1,0 +1,20 @@
+name: Build
+on: [push, pull_request]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo test --release
+      - run: cargo build --release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gravity
+          path: target/release/gravity.exe
+      # Push a tag like v0.2.0 to publish a release with the exe attached.
+      - if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create $env:GITHUB_REF_NAME target/release/gravity.exe --generate-notes
